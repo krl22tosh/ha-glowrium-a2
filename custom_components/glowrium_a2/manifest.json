@@ -1,13 +1,23 @@
 {
   "domain": "glowrium_a2",
   "name": "Glowrium A2 Reef Light",
-  "codeowners": [],
+  "bluetooth": [
+    {
+      "local_name": "Glowrium-A2*",
+      "connectable": true
+    }
+  ],
+  "codeowners": [
+    "@krl22tosh"
+  ],
   "config_flow": true,
-  "dependencies": ["bluetooth"],
-  "bluetooth": [{"local_name": "Glowrium-A2*", "connectable": true}],
-  "documentation": "https://example.invalid/glowrium",
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/krl22tosh/ha-glowrium-a2",
   "integration_type": "device",
   "iot_class": "local_push",
+  "issue_tracker": "https://github.com/krl22tosh/ha-glowrium-a2/issues",
   "requirements": [],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
